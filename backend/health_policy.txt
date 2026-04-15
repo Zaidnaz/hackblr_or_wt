@@ -1,0 +1,7 @@
+Scheme Overview: Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY) is a flagship health insurance scheme by the Government of India. It provides a health cover of Rs. 5 lakhs per family per year for secondary and tertiary care hospitalization.
+
+Eligibility: Eligibility is based on the Socio-Economic Caste Census (SECC) 2011 data. There is no cap on family size, age, or gender. Pre-existing conditions are covered from day one. To check eligibility, beneficiaries can visit the Am I Eligible portal, call the helpline at 14555, or visit an empanelled hospital.
+
+Required Documents: To get the Ayushman card, beneficiaries need to visit a Common Service Centre (CSC) or an empanelled hospital with their Aadhaar Card, Ration Card, or any government-issued photo ID. A mobile number is also required for OTP verification.
+
+Hospital Coverage: The scheme covers cashless treatment at all public hospitals and empanelled private hospitals. Beneficiaries do not need to pay anything for the treatment, room charges, surgery, doctor consultations, or medicines during their hospital stay.
